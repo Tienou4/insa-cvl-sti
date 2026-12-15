@@ -4,7 +4,7 @@ options {
 
     recursion yes;
     allow-query { any; };
-    allow-recursion { 10.0.0.0/8; localhost; };
+    allow-recursion { 10.10.2.0/24; 10.10.3.0/24; localhost; };
 
     // Q4.1 : tout ce qui n'est pas dans notre zone part vers un autre DNS
     forwarders { 8.8.8.8; 1.1.1.1; };
