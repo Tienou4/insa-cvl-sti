@@ -1,6 +1,6 @@
 <div align="center">
 
-# INSA CVL — Sécurité et Technologies Informatiques
+# Mes travaux à l'INSA Centre Val de Loire
 
 **Programmation système et réseau en C sous Linux · Assembleur x86 · Python · Administration réseau sur Proxmox**
 
@@ -32,7 +32,8 @@ dossier, et se remplit au fur et à mesure.
 | Cours | Travail | Statut |
 |---|---|---|
 | Programmation système | [TD1 — Appels système](programmation-systeme/td/td01-appels-systeme/) | ✅ Terminé |
-| | TD1 bis à TD8 · TP mini-glibc (`mini_cat`, mini-shell) | ⏳ À venir |
+| | [TP1 — mini-glibc](https://github.com/Tienou4/mini-glibc), dans son propre dépôt | ✅ Terminé |
+| | TD1 bis à TD8 · mini-shell | ⏳ À venir |
 | Programmation réseau | [TD1 — Client NTP en UDP](programmation-reseaux/td/td01-client-ntp/) | ✅ Terminé |
 | | [TD2 — UDP / TCP](programmation-reseaux/td/td02-udp-tcp/) · [TD3 — Serveur multi-client](programmation-reseaux/td/td03-tcp-multiclient/) | ✅ Terminé |
 | | [TP noté — Chat IRC (serveur `poll`, client NTP, comptes, salons, fichiers)](programmation-reseaux/tp/tp01-irc-note/) | ✅ Terminé |
@@ -72,13 +73,11 @@ statique de gcc), les passe à `cppcheck`, exécute les TD système sous Address
 assemble les TD d'assembleur avec `nasm` et exécute ceux qui se terminent proprement,
 lance les tests du TD3 et du TP IRC (sous AddressSanitizer), et lance chaque script Python (ses `assert` servent de tests).
 
-## Auteur
+## Projets liés
 
-**Ulrich Brayanne Tienou** — élève-ingénieur en cybersécurité, INSA CVL.
-Recherche une **alternance de 2 ans à partir de septembre 2027**.
+- [mini-glibc](https://github.com/Tienou4/mini-glibc) : mon TP de bibliothèque C écrite avec les seuls appels système
+- [c-data-structures](https://github.com/Tienou4/c-data-structures) : structures de données en C
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-ulrich--tienou-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ulrich-tienou)
-[![GitHub](https://img.shields.io/badge/GitHub-Tienou4-181717?logo=github)](https://github.com/Tienou4)
+---
 
-Autres projets : [c-data-structures](https://github.com/Tienou4/c-data-structures) ·
-[matrix-logic-puzzles](https://github.com/Tienou4/matrix-logic-puzzles)
+[Brayanne Ulrich](https://github.com/Tienou4), élève-ingénieur en cybersécurité à l'INSA Centre Val de Loire (filière STI). Je cherche une alternance de 2 ans dès septembre 2027 : [LinkedIn](https://www.linkedin.com/in/ulrich-tienou).
